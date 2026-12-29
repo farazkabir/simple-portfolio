@@ -8,7 +8,7 @@ Faraz Kabir Khan's standalone CV covers AI research, web development, education,
 
 Download or clone the repository, keep the folders together, and open [index.html](index.html) in a browser. No package installation, build step, or local server is required.
 
-- Use the navigation links to jump between sections. As you scroll, the current section is underlined in green.
+- Use the navigation links to jump between sections. As you scroll, the current section's link turns green.
 - Select a role in **Experience** to expand or collapse its responsibilities.
 - Select **New Quote** to load another quotation.
 - Select **Print CV** under **Contact** to print or save a PDF. The print layout expands all roles, includes the contact links, and omits the portrait, navigation, and quote. Turn off browser headers and footers to keep the local file path out of the PDF.

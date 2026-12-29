@@ -44,12 +44,6 @@ nav {
     color: var(--color-1);
 }
 
-.navbar .nav-link.active {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.38em;
-}
-
 @media (prefers-reduced-motion: reduce) {
     .navbar .nav-link { transition: none; }
 }
