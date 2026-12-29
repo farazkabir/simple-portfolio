@@ -1,16 +1,58 @@
-const printButton = document.querySelector('#print');
-printButton.hidden = false;
-printButton.addEventListener('click', () => window.print());
+document.getElementById("print").addEventListener("click", () => window.print());
 
-// Reveal all roles for printing, then restore the reader's previous selection.
-const collapsedRoles = new Set();
-window.addEventListener('beforeprint', () => {
-    for (const role of document.querySelectorAll('details:not([open])')) {
-        collapsedRoles.add(role);
-        role.open = true;
+const menu = document.getElementById("navbarNav");
+menu.addEventListener("click", event => {
+    if (event.target.closest("a") && menu.classList.contains("show")) {
+        window.bootstrap?.Collapse.getInstance(menu)?.hide();
     }
 });
-window.addEventListener('afterprint', () => {
-    for (const role of collapsedRoles) role.open = false;
-    collapsedRoles.clear();
+
+$(function () {
+    const quoteText = $("#quote-text");
+    const quoteAuthor = $("#quote-author");
+    const newQuoteBtn = $("#new-quote-btn");
+
+    const setLoadingState = (isLoading) => {
+        newQuoteBtn.prop("disabled", isLoading);
+        newQuoteBtn.text(isLoading ? "Loading..." : "New Quote");
+    };
+
+    const cleanText = value => String(value).replace(/\s*\u2014\s*/g, " - ");
+
+    const renderQuote = (quote, author) => {
+        quoteText.text(`"${cleanText(quote)}"`);
+        quoteAuthor.text(`- ${cleanText(author || "Unknown")}`);
+    };
+
+    const renderError = () => {
+        quoteText.text("Could not load a quote right now.");
+        quoteAuthor.text("- Please try again");
+    };
+
+    const fetchRandomQuote = () => {
+        setLoadingState(true);
+        // Lightweight public endpoint used for random quote refreshes.
+        $.ajax({
+            url: "https://dummyjson.com/quotes/random",
+            method: "GET",
+            dataType: "json",
+            timeout: 8000,
+        })
+            .done((response) => {
+                if (response && response.quote) {
+                    renderQuote(response.quote, response.author);
+                } else {
+                    renderError();
+                }
+            })
+            .fail(() => {
+                renderError();
+            })
+            .always(() => {
+                setLoadingState(false);
+            });
+    };
+
+    newQuoteBtn.on("click", fetchRandomQuote);
+    fetchRandomQuote();
 });

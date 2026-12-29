@@ -1,0 +1,49 @@
+@page { margin: 15mm; }
+:root {
+    --bg: white;
+    --text: #111;
+    --text2: #222;
+    --color-1: #125530;
+}
+body { font: 10.5pt/1.4 Arial, sans-serif; }
+main.container { max-width: none; margin: 0 !important; padding: 0; }
+nav, footer, .profile-image, #references, section:has(.info-panels-row),
+.timeline::before, .timeline-dot, .accordion-item::before, .accordion-button::after,
+.skills-marquee::before, .skills-marquee::after, .skill-chip img, #skills > p {
+    display: none !important;
+}
+[data-aos] { opacity: 1 !important; transform: none !important; }
+.cv-header { min-height: 0; text-align: left !important; padding: 0 !important; }
+.cv-header h1 { font-size: 22pt; }
+.cv-header .lead { font-size: 12pt; }
+main > section { margin-bottom: 1rem !important; }
+main h2, main h3, .timeline-heading {
+    font-size: 14pt;
+    text-align: left !important;
+    margin-bottom: .4rem !important;
+    break-after: avoid;
+}
+.reflection-card, .timeline-panel, .skills-marquee, .skill-chip, .publication-card,
+.publication-link {
+    border: none;
+    background: none;
+    padding: 0;
+    box-shadow: none;
+}
+.timeline-panel, .timeline-panel *, .accordion-body { color: #111 !important; }
+#experience .row, #experience .col, .publications-grid { display: block !important; }
+#experience .row { margin: 0; }
+#experience .col { margin: .6rem 0; padding: 0; }
+.timeline-title, .timeline-accordion .accordion-button .timeline-title,
+.timeline-period, .timeline-accordion .accordion-button .timeline-period { font-size: 11pt; }
+.accordion-collapse { display: block !important; height: auto !important; }
+.timeline-item, .timeline-accordion .accordion-item, .publication-card {
+    padding: 0;
+    margin-bottom: .7rem;
+    break-inside: avoid;
+}
+.skills-track { animation: none; width: auto; flex-wrap: wrap; gap: .2rem .75rem; }
+.skill-chip { font-size: 10pt; }
+.skill-chip[aria-hidden="true"] { display: none; }
+.skills-marquee, .publication-card p { margin-bottom: .3rem !important; }
+.publication-link { text-decoration: underline; }

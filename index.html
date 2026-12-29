@@ -1,123 +1,291 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Education, work experience, technical skills and research publications of Faraz Kabir Khan.">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Education, work experience, technical skills and research publications of Faraz Kabir Khan."
+    />
     <title>Faraz Kabir Khan | Curriculum Vitae</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/cv.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/print.css" media="print" />
   </head>
   <body id="top">
-    <nav aria-label="CV sections">
-      <a href="#biography">Biography</a>
-      <a href="#background">Education &amp; Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#publications">Publications</a>
-      <button id="print" type="button" hidden>Print CV</button>
+    <nav class="navbar navbar-dark navbar-expand-md sticky-top py-2">
+      <div class="container">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#biography">Biography</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#publications">Publications</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#top">CV</a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </nav>
-    <main>
-      <header class="cv-header">
+
+    <main class="container my-5">
+      <section class="text-center mb-5 pb-3 position-relative section-border cv-header ">
+        <h1 class="display-4 fw-bold text-primary">Faraz Kabir Khan</h1>
+        <p class="lead mb-0">
+          AI Researcher | Web Developer
+        </p>
         <img src="images/profile.png" alt="Faraz Kabir Khan" class="profile-image">
-        <h1>Faraz Kabir Khan</h1>
-        <p>AI Researcher | Web Developer</p>
-      </header>
-      <section id="biography">
-        <h2>Biography</h2>
-        <p>I am currently pursuing a Master of Information Technology (IT) at the University of Western Australia. Besides my studies, I am working as an AI trainer in the role of a human grader at DataAnnotation Tech. Prior to this, I served clients from the USA, Canada, and other countries for over 2.5 years as a senior front-end web developer at BiTechX while studying for my bachelor's degree.</p>
-        <p>At my former university, I contributed to two impactful projects: Mars Rover (integrating AI features, website development, and maintenance) and Driverless Formula Racing Car (strategizing software, hardware frameworks, and dataset creation). Additionally, I engaged in multiple research projects, some of which were published in peer-reviewed journals. I am eager to apply my IT skills, especially in AI or web development. My passion for learning and problem-solving fuels my pursuit of new opportunities and connections.</p>
       </section>
-      <section id="background">
-        <h2>Education &amp; Experience</h2>
-        <div class="columns">
-          <section class="timeline-panel">
-            <h3 class="timeline-heading">Education</h3>
-            <div class="timeline">
+
+      <section class="reflection-card mb-5" id="biography">
+        <h2 class="mb-3 text-primary text-center">Biography</h2>
+        <p class="mb-0">
+          I am currently pursuing a Master of Information Technology (IT) at the University of Western Australia.
+          Besides my studies, I am working as an AI trainer in the role of a human grader at DataAnnotation Tech.
+          Prior to this, I served clients from the USA, Canada, and other countries for over 2.5 years as a senior front-end web developer at BiTechX while studying for my bachelor's degree.
+           At my former university, I contributed to two impactful projects: Mars Rover (integrating AI features, website development, and maintenance) and Driverless Formula Racing Car (strategizing software, hardware frameworks, and dataset creation).
+            Additionally, I engaged in multiple research projects, some of which were published in peer-reviewed journals.
+            I am eager to apply my IT skills, especially in AI or web development. My passion for learning and problem-solving fuels my pursuit of new opportunities and connections.
+        </p>
+      </section>
+
+      <section id="experience" class=" mb-5">
+        <h3 class="mb-5 text-center text-primary">Education & Experience</h3>
+        <div class="row row-cols-1 row-cols-xl-2 g-4 align-items-stretch">
+          <div class="col d-flex">
+            <div class="timeline-panel w-100">
+              <h4 class="timeline-heading">Education</h4>
+              <div class="timeline">
               <article class="timeline-item">
                 <span class="timeline-dot dot-green" aria-hidden="true"></span>
-                <p class="timeline-title">The University of Western Australia</p>
-                <p class="timeline-period">Master of Information Technology</p>
-                <p class="timeline-period">2024 - Present</p>
+                <p class="timeline-title mb-1">The University of Western Australia</p>
+                <p class="timeline-period mb-1">Master of Information Technology</p>
+                <p class="timeline-period mb-0">2024 - Present</p>
               </article>
               <article class="timeline-item">
                 <span class="timeline-dot dot-blue" aria-hidden="true"></span>
-                <p class="timeline-title">Ahsanullah University of Science and Technology</p>
-                <p class="timeline-period">Bachelor of Science in Computer Science and Engineering</p>
-                <p class="timeline-period">2017 - 2022</p>
+                <p class="timeline-title mb-1">Ahsanullah University of Science and Technology</p>
+                <p class="timeline-period mb-1">Bachelor of Science in Computer Science and Engineering</p>
+                <p class="timeline-period mb-0">2017 - 2022</p>
               </article>
+
             </div>
-          </section>
-          <section class="timeline-panel">
-            <h3 class="timeline-heading">Experience</h3>
-            <div class="timeline">
-              <details class="timeline-item" open>
-                <summary>
-                  <span class="timeline-title">DataAnnotation Tech | Freelance AI Trainer</span>
-                  <span class="timeline-period">Remote | Apr 2024 - Present</span>
-                </summary>
-                <ul>
-                  <li>Reviewed and graded the responses of AI models in Python, JavaScript, C++, and related frameworks for data science and software engineering tasks.</li>
-                  <li>Created and applied evaluation rubrics to judge AI responses for technical accuracy, relevance, completeness, and instruction adherence.</li>
-                </ul>
-              </details>
-              <details class="timeline-item">
-                <summary>
-                  <span class="timeline-title">Research Collaboration | with Dr. Azad</span>
-                  <span class="timeline-period">Jouf University (Remote) | Jan 2023 - Jan 2024</span>
-                </summary>
-                <ul>
-                  <li>Engaged in two research projects: "A Robust Tree-based Stacking Machine Learning Model for the Prediction of Obesity in Adulthood" and "Early Detection of Chronic Kidney Diseases Based on Fine-Tuning Deep Learning Models."</li>
-                  <li>Performed in-depth data analysis and visualization, applied various data processing techniques, implemented cutting-edge machine learning and deep learning methodologies, and actively contributed to article writing.</li>
-                </ul>
-              </details>
-              <details class="timeline-item">
-                <summary>
-                  <span class="timeline-title">BiTechX | Senior Front-end Web Developer</span>
-                  <span class="timeline-period">Remote | Jan 2019 - Jul 2021</span>
-                </summary>
-                <ul>
-                  <li>Developed Encore-based theme-variant for the Kajabi platform, which was one of the top-selling products/services.</li>
-                  <li>Converted numerous designs to webpages using platforms such as WordPress, Shopify, ClickFunnels, and coding from scratch.</li>
-                </ul>
-              </details>
             </div>
-          </section>
+          </div>
+
+          <div class="col d-flex">
+            <div class="timeline-panel w-100">
+              <h4 class="timeline-heading">Experience</h4>
+              <div class="timeline">
+                <div class="accordion timeline-accordion" id="workTimelineAccordion">
+                  <div class="accordion-item timeline-item">
+                    <h2 class="accordion-header" id="work-heading-1">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#work-collapse-1"
+                        aria-expanded="true"
+                        aria-controls="work-collapse-1"
+                      >
+                        <span class="d-flex flex-column text-start">
+                          <span class="timeline-title">DataAnnotation Tech | Freelance AI Trainer</span>
+                          <span class="timeline-period">Remote | Apr 2024 - Present</span>
+                        </span>
+                      </button>
+                    </h2>
+                    <div
+                      id="work-collapse-1"
+                      class="accordion-collapse collapse show"
+                      data-bs-parent="#workTimelineAccordion"
+                    >
+                      <div class="accordion-body">
+                        <ul class="mb-0">
+                          <li>
+                            Reviewed and graded the responses of AI models in Python, JavaScript, C++, and related frameworks for data science and software engineering tasks.
+                          </li>
+                          <li>
+                            Created and applied evaluation rubrics to judge AI responses for technical accuracy, relevance, completeness, and instruction adherence.
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item timeline-item">
+                    <h2 class="accordion-header" id="work-heading-2">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#work-collapse-2"
+                        aria-expanded="false"
+                        aria-controls="work-collapse-2"
+                      >
+                        <span class="d-flex flex-column text-start">
+                          <span class="timeline-title">Research Collaboration | with Dr. Azad</span>
+                          <span class="timeline-period">Jouf University (Remote) | Jan 2023 - Jan 2024</span>
+                        </span>
+                      </button>
+                    </h2>
+                    <div
+                      id="work-collapse-2"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#workTimelineAccordion"
+                    >
+                      <div class="accordion-body">
+                        <ul class="mb-0">
+                          <li>
+                            Engaged in two research projects: "A Robust Tree-based Stacking Machine Learning Model for the Prediction of Obesity in Adulthood" and "Early Detection of Chronic Kidney Diseases Based on Fine-Tuning Deep Learning Models."
+                          </li>
+                          <li>
+                            Performed in-depth data analysis and visualization, applied various data processing techniques, implemented cutting-edge machine learning and deep learning methodologies, and actively contributed to article writing.
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item timeline-item">
+                    <h2 class="accordion-header" id="work-heading-3">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#work-collapse-3"
+                        aria-expanded="false"
+                        aria-controls="work-collapse-3"
+                      >
+                        <span class="d-flex flex-column text-start">
+                          <span class="timeline-title">BiTechX | Senior Front-end Web Developer</span>
+                          <span class="timeline-period">Remote | Jan 2019 - Jul 2021</span>
+                        </span>
+                      </button>
+                    </h2>
+                    <div
+                      id="work-collapse-3"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#workTimelineAccordion"
+                    >
+                      <div class="accordion-body">
+                        <ul class="mb-0">
+                          <li>
+                            Developed Encore-based theme-variant for the Kajabi platform, which was one of the top-selling products/services.
+                          </li>
+                          <li>
+                            Converted numerous designs to webpages using platforms such as WordPress, Shopify, ClickFunnels, and coding from scratch.
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+      </section>
+
+      <section id="skills" class=" mb-5">
+        <h3 class="mb-3 text-center text-primary">Skills</h3>
+        <p class="mb-3 text-center">
+          Technologies and platforms I have used across web, software, and AI projects.
+        </p>
+
+        <div class="skills-marquee mb-3" role="group" aria-label="Programming and web skills marquee">
+          <div class="skills-track">
+            <div class="skill-chip"><img src="images/skills/c.svg" alt="C logo" /><span>C</span></div>
+            <div class="skill-chip"><img src="images/skills/cplusplus.svg" alt="C++ logo" /><span>C++</span></div>
+            <div class="skill-chip"><img src="images/skills/java.svg" alt="Java logo" /><span>Java</span></div>
+            <div class="skill-chip"><img src="images/skills/python.svg" alt="Python logo" /><span>Python</span></div>
+            <div class="skill-chip"><img src="images/skills/javascript.svg" alt="JavaScript logo" /><span>JavaScript</span></div>
+            <div class="skill-chip"><img src="images/skills/csharp.svg" alt="C Sharp logo" /><span>C#</span></div>
+            <div class="skill-chip"><img src="images/skills/sqlserver.svg" alt="SQL logo" /><span>SQL</span></div>
+            <div class="skill-chip"><img src="images/skills/html5.svg" alt="HTML logo" /><span>HTML</span></div>
+            <div class="skill-chip"><img src="images/skills/css3.svg" alt="CSS logo" /><span>CSS</span></div>
+            <div class="skill-chip"><img src="images/skills/sass.svg" alt="SCSS logo" /><span>SCSS</span></div>
+
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/c.svg" alt="C logo" /><span>C</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/cplusplus.svg" alt="C++ logo" /><span>C++</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/java.svg" alt="Java logo" /><span>Java</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/python.svg" alt="Python logo" /><span>Python</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/javascript.svg" alt="JavaScript logo" /><span>JavaScript</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/csharp.svg" alt="C Sharp logo" /><span>C#</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/sqlserver.svg" alt="SQL logo" /><span>SQL</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/html5.svg" alt="HTML logo" /><span>HTML</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/css3.svg" alt="CSS logo" /><span>CSS</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/sass.svg" alt="SCSS logo" /><span>SCSS</span></div>
+          </div>
+        </div>
+
+        <div class="skills-marquee skills-marquee-reverse" role="group" aria-label="Framework and AI skills marquee">
+          <div class="skills-track">
+            <div class="skill-chip"><img src="images/skills/bootstrap.svg" alt="Bootstrap logo" /><span>Bootstrap</span></div>
+            <div class="skill-chip"><img src="images/skills/tailwindcss.svg" alt="TailwindCSS logo" /><span>TailwindCSS</span></div>
+            <div class="skill-chip"><img src="images/skills/dotnetcore.svg" alt="ASP.NET logo" /><span>ASP.NET MVC</span></div>
+            <div class="skill-chip"><img src="images/skills/wordpress.svg" alt="WordPress logo" /><span>WordPress</span></div>
+            <div class="skill-chip"><img src="images/skills/entityframework.svg" alt="Entity Framework logo" /><span>Entity</span></div>
+            <div class="skill-chip"><img src="images/skills/arduino.svg" alt="Arduino logo" /><span>Arduino</span></div>
+            <div class="skill-chip"><img src="images/skills/pytorch.svg" alt="PyTorch logo" /><span>PyTorch</span></div>
+            <div class="skill-chip"><img src="images/skills/tensorflow.svg" alt="Tensorflow logo" /><span>Tensorflow</span></div>
+            <div class="skill-chip"><img src="images/skills/opencv.svg" alt="OpenCV logo" /><span>OpenCV</span></div>
+            <div class="skill-chip"><span>Kajabi</span></div>
+
+
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/bootstrap.svg" alt="Bootstrap logo" /><span>Bootstrap</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/tailwindcss.svg" alt="TailwindCSS logo" /><span>TailwindCSS</span></div>
+            <div class="skill-chip"><img src="images/skills/vuejs.svg" alt="Vue.js logo" /><span>Vue.js</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/dotnetcore.svg" alt="ASP.NET logo" /><span>ASP.NET MVC</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/wordpress.svg" alt="WordPress logo" /><span>WordPress</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/arduino.svg" alt="Arduino logo" /><span>Arduino</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/pytorch.svg" alt="PyTorch logo" /><span>PyTorch</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/tensorflow.svg" alt="Tensorflow logo" /><span>Tensorflow</span></div>
+            <div class="skill-chip" aria-hidden="true"><img src="images/skills/opencv.svg" alt="OpenCV logo" /><span>OpenCV</span></div>
+            <div class="skill-chip" aria-hidden="true"><span>Kajabi</span></div>
+
+          </div>
         </div>
       </section>
-      <section id="skills">
-        <h2>Skills</h2>
-        <ul class="skills">
-          <li class="skill-chip"><img src="images/skills/c.svg" alt="" /><span>C</span></li>
-          <li class="skill-chip"><img src="images/skills/cplusplus.svg" alt="" /><span>C++</span></li>
-          <li class="skill-chip"><img src="images/skills/java.svg" alt="" /><span>Java</span></li>
-          <li class="skill-chip"><img src="images/skills/python.svg" alt="" /><span>Python</span></li>
-          <li class="skill-chip"><img src="images/skills/javascript.svg" alt="" /><span>JavaScript</span></li>
-          <li class="skill-chip"><img src="images/skills/csharp.svg" alt="" /><span>C#</span></li>
-          <li class="skill-chip"><img src="images/skills/sqlserver.svg" alt="" /><span>SQL</span></li>
-          <li class="skill-chip"><img src="images/skills/html5.svg" alt="" /><span>HTML</span></li>
-          <li class="skill-chip"><img src="images/skills/css3.svg" alt="" /><span>CSS</span></li>
-          <li class="skill-chip"><img src="images/skills/sass.svg" alt="" /><span>SCSS</span></li>
-          <li class="skill-chip"><img src="images/skills/bootstrap.svg" alt="" /><span>Bootstrap</span></li>
-          <li class="skill-chip"><img src="images/skills/tailwindcss.svg" alt="" /><span>TailwindCSS</span></li>
-          <li class="skill-chip"><img src="images/skills/dotnetcore.svg" alt="" /><span>ASP.NET MVC</span></li>
-          <li class="skill-chip"><img src="images/skills/wordpress.svg" alt="" /><span>WordPress</span></li>
-          <li class="skill-chip"><img src="images/skills/entityframework.svg" alt="" /><span>Entity Framework</span></li>
-          <li class="skill-chip"><img src="images/skills/arduino.svg" alt="" /><span>Arduino</span></li>
-          <li class="skill-chip"><img src="images/skills/pytorch.svg" alt="" /><span>PyTorch</span></li>
-          <li class="skill-chip"><img src="images/skills/tensorflow.svg" alt="" /><span>TensorFlow</span></li>
-          <li class="skill-chip"><img src="images/skills/opencv.svg" alt="" /><span>OpenCV</span></li>
-          <li class="skill-chip"><span>Kajabi</span></li>
-          <li class="skill-chip"><img src="images/skills/vuejs.svg" alt="" /><span>Vue.js</span></li>
-        </ul>
-      </section>
-      <section id="publications">
-        <h2>Publications</h2>
+
+
+
+      <section class=" mb-5 publications-section border-0" id="publications">
+        <h3 class="mb-3 text-center text-primary">Publications</h3>
         <div class="publications-grid">
           <article class="publication-card">
-            <p>
+            <p class="mb-3">
               <span class="publication-title"
                 >"XAI-Enhanced Machine Learning for Obesity Risk Classification: A
                 Stacking Approach With LIME Explanations"</span
@@ -131,11 +299,12 @@
               href="https://ieeexplore.ieee.org/abstract/document/10843688"
               target="_blank"
               rel="noopener noreferrer"
-              >View on IEEE Xplore</a
+              >View</a
             >
           </article>
+
           <article class="publication-card">
-            <p>
+            <p class="mb-3">
               <span class="publication-title">"Book Cover Synthesis from the Summary"</span>,
               Emdadul Haque, <span class="publication-author-highlight">Md. Faraz Kabir Khan</span>,
               Mohammad Imrul Jubair, Jarin Anjum, Abrar Zahir Niloy, In 19th
@@ -147,11 +316,12 @@
               href="https://ieeexplore.ieee.org/document/10017541"
               target="_blank"
               rel="noopener noreferrer"
-              >View on IEEE Xplore</a
+              >View</a
             >
           </article>
+
           <article class="publication-card">
-            <p>
+            <p class="mb-3">
               <span class="publication-title"
                 >"Shapes2Toon: Generating Cartoon Characters from Simple Geometric
                 Shapes"</span
@@ -166,12 +336,146 @@
               href="https://ieeexplore.ieee.org/document/10017484"
               target="_blank"
               rel="noopener noreferrer"
-              >View on IEEE Xplore</a
+              >View</a
             >
           </article>
         </div>
       </section>
+
+      <section class="mb-5">
+        <div class="row g-4 info-panels-row">
+          <div class="col-lg-7 d-flex">
+            <section class="reflection-entry w-100 quote-section mb-0">
+              <div class="d-flex align-items-center gap-2 mb-2 justify-content-center">
+                <h3 class="mb-0 text-center text-primary">Today's Inspiration</h3>
+              </div>
+              <p class="mb-3 text-center">
+                A motivational quote fetched live via AJAX from a public API.
+              </p>
+
+              <div class="quote-card" id="quote-card" aria-live="polite">
+                <blockquote class="quote-text mb-3" id="quote-text">
+                  Loading a quote...
+                </blockquote>
+                <p class="quote-author mb-0" id="quote-author">- Please wait</p>
+              </div>
+
+              <button type="button" id="new-quote-btn" class="d-flex btn btn-outline-primary mt-3 mx-auto">
+                New Quote
+              </button>
+            </section>
+          </div>
+
+          <div class="col-lg-5 d-flex">
+            <section class="critical-eval w-100 connect-section mb-0">
+              <h3 class="mb-3 text-primary text-center">Explore the CV</h3>
+              <p class="connect-intro text-center mb-4">
+                Review my experience and research, or print a copy of my CV.
+              </p>
+              <div class="connect-grid">
+                <a class="connect-item" href="#experience">
+                  <span class="connect-label">Career</span>
+                  <span class="connect-value">Education &amp; experience</span>
+                </a>
+                <a class="connect-item" href="#publications">
+                  <span class="connect-label">Research</span>
+                  <span class="connect-value">Publications</span>
+                </a>
+                <button type="button" class="connect-item" id="print">
+                  <span class="connect-label">Print CV</span>
+                  <span class="connect-value">Print or save as PDF</span>
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class=" mb-5 " id="references">
+        <h3 class="mb-3 text-center text-primary">References</h3>
+        <p class="mb-3 text-center">
+          Sources utilized in preparing this website, including AI assistance:
+        </p>
+        <ol class="references-list pt-3">
+
+          <li>
+            Google (2026) <em>Gemini Pro</em> [Large language model].
+            Available at:
+            <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"
+              >https://gemini.google.com/</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            OpenAI (2026) <em>ChatGPT (GPT-5-Codex)</em> [Large language model].
+            Available at:
+            <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"
+              >https://chatgpt.com/</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            Anysphere (2026) <em>Cursor IDE and Cursor Agent documentation</em>.
+            Available at:
+            <a href="https://docs.cursor.com/" target="_blank" rel="noopener noreferrer"
+              >https://docs.cursor.com/</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            Bootstrap Team (2024) <em>Bootstrap v5.3 documentation</em>.
+            Available at:
+            <a href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener noreferrer"
+              >https://getbootstrap.com/docs/5.3/</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            Bootstrap Team (2024) <em>Bootstrap Icons</em>.
+            Available at:
+            <a href="https://icons.getbootstrap.com/" target="_blank" rel="noopener noreferrer"
+              >https://icons.getbootstrap.com/</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            Google Fonts (n.d.) <em>Poppins font family</em>.
+            Available at:
+            <a href="https://fonts.google.com/specimen/Poppins" target="_blank" rel="noopener noreferrer"
+              >https://fonts.google.com/specimen/Poppins</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            jQuery Foundation (2024) <em>jQuery API documentation</em>.
+            Available at:
+            <a href="https://api.jquery.com/" target="_blank" rel="noopener noreferrer"
+              >https://api.jquery.com/</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            DummyJSON (n.d.) <em>Random quote API endpoint</em>.
+            Available at:
+            <a href="https://dummyjson.com/quotes/random" target="_blank" rel="noopener noreferrer"
+              >https://dummyjson.com/quotes/random</a
+            > (Accessed: 14 April 2026).
+          </li>
+          <li>
+            Devicon (n.d.) <em>Developer technology icons</em>.
+            Available at:
+            <a href="https://devicon.dev/" target="_blank" rel="noopener noreferrer"
+              >https://devicon.dev/</a
+            > (Accessed: 14 April 2026).
+          </li>
+        </ol>
+      </section>
     </main>
-    <footer class="footer"><a href="#top">Back to top</a></footer>
+
+    <footer class="footer text-center py-4">
+      <p class="mb-0">Curriculum Vitae | <a href="#top">Md Faraz Kabir Khan</a></p>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/reveal.js"></script>
+    <script src="js/cv.js"></script>
   </body>
 </html>

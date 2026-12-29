@@ -10,17 +10,20 @@ Download or clone the repository, keep the folders together, and open [index.htm
 
 - Use the navigation links to jump between sections.
 - Select a role in **Experience** to expand or collapse its responsibilities.
-- Select **Print CV** to print or save a PDF. The print layout expands all roles and omits the portrait and navigation. Turn off browser headers and footers to keep the local file path out of the PDF.
+- Select **New Quote** to load another quotation.
+- Select **Print CV** under **Explore the CV** to print or save a PDF. The print layout expands all roles and omits the portrait, navigation, quote, and website references. Turn off browser headers and footers to keep the local file path out of the PDF.
 
-The CV text, portrait, and skill icons work offline. The browser uses a system font if it cannot load Poppins from Google Fonts. Opening the publication links requires an internet connection.
+The portrait and skill icons are stored locally. Connect to the internet for the original layout, fonts, and interactive features. The page loads Bootstrap, Poppins, AOS, and jQuery from external hosts and fetches quotes from [DummyJSON](https://dummyjson.com/quotes/random).
 
 ## Update the page
 
 | File | Contents |
 | --- | --- |
 | [index.html](index.html) | Biography, education, experience, skills, and publication links |
-| [css/style.css](css/style.css) | Responsive layout, colors, typography, and print styles |
-| [js/cv.js](js/cv.js) | Print button and restoration of expanded roles after printing |
+| [css/style.css](css/style.css) | Responsive layout, colors, typography, and scrolling skill rows |
+| [css/print.css](css/print.css) | Print and PDF layout |
+| [js/cv.js](js/cv.js) | Quote refresh, mobile navigation, and print button |
+| [js/reveal.js](js/reveal.js) | Scroll animations |
 | [images/](images/) | Portrait and local [Devicon](https://devicon.dev/) skill icons |
 
 ## Preview
