@@ -7,7 +7,7 @@
 }
 body { font: 10.5pt/1.4 Arial, sans-serif; }
 main.container { max-width: none; margin: 0 !important; padding: 0; }
-nav, footer, .profile-image, #references, section:has(.info-panels-row),
+nav, footer, .profile-image, .info-panels-row > .col-lg-7, #print, .connect-intro,
 .timeline::before, .timeline-dot, .accordion-item::before, .accordion-button::after,
 .skills-marquee::before, .skills-marquee::after, .skill-chip img, #skills > p {
     display: none !important;
@@ -23,7 +23,7 @@ main h2, main h3, .timeline-heading {
     margin-bottom: .4rem !important;
     break-after: avoid;
 }
-.reflection-card, .timeline-panel, .skills-marquee, .skill-chip, .publication-card,
+.connect-section, .connect-item, .reflection-card, .timeline-panel, .skills-marquee, .skill-chip, .publication-card,
 .publication-link {
     border: none;
     background: none;
@@ -47,3 +47,10 @@ main h2, main h3, .timeline-heading {
 .skill-chip[aria-hidden="true"] { display: none; }
 .skills-marquee, .publication-card p { margin-bottom: .3rem !important; }
 .publication-link { text-decoration: underline; }
+
+.info-panels-row { margin: 0; break-inside: avoid; }
+.info-panels-row > .col-lg-5 { width: 100%; padding: 0; margin: 0; }
+.connect-section h3 { text-align: left !important; }
+.connect-grid { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.connect-label { display: none; }
+.connect-value { font-weight: normal; text-decoration: underline; }

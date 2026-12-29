@@ -1,3 +1,4 @@
+document.getElementById("copyright-year").textContent = new Date().getFullYear();
 document.getElementById("print").addEventListener("click", () => window.print());
 
 const menu = document.getElementById("navbarNav");
