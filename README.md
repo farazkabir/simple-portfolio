@@ -2,7 +2,9 @@
 
 Faraz Kabir Khan's standalone CV covers AI research, web development, education, technical skills, and three publications on IEEE Xplore. It began as the CV page of a university course assignment.
 
-[View the full-page screenshot](docs/cv.png)
+[![Portfolio homepage with the navigation, portrait and biography](docs/preview.png)](docs/cv.png)
+
+[View the full-page screenshot (1280 × 2636)](docs/cv.png)
 
 ## Open the portfolio
 
@@ -26,6 +28,9 @@ The portrait and skill icons are stored locally. Connect to the internet for the
 | [js/reveal.js](js/reveal.js) | Scroll animations |
 | [images/](images/) | Portrait and local [Devicon](https://devicon.dev/) skill icons |
 
-## Preview
+<details>
+<summary>Full portfolio screenshot</summary>
 
-![Full CV with biography, timelines, skills and publications](docs/cv.png)
+![Full CV with biography, timelines, skills, publications, contact links and copyright footer](docs/cv.png)
+
+</details>
